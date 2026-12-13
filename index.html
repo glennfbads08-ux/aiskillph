@@ -433,7 +433,7 @@ fbq('track','PageView');
   document.getElementById("faq").innerHTML = faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
 }
 {
-  const ENDPOINT = "APPS_SCRIPT_URL";
+  const ENDPOINT = "https://script.google.com/macros/s/AKfycbwFyVwGXD4tcU0Hvm4mG16hC8skI7dGjtnJ9dNXjkemv0UQ1CK7wVn3wgFoqC3K1w0y7A/exec";
   const track = (ev, data) => { try { window.fbq && fbq("track", ev, data); } catch (e) {} };
   let started = false;
   document.querySelectorAll("a.enroll").forEach(a => a.addEventListener("click", () => {
