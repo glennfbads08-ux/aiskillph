@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build AI Workforces · 1-on-1 coaching with Glenn</title>
+<meta name="description" content="1-on-1 coaching for Filipino VAs and freelancers: build AI workforces and automations businesses pay thousands for. ₱10,000.">
+<meta property="og:title" content="Build AI systems businesses pay $4,000+ for">
+<meta property="og:description" content="1-on-1 coaching with Glenn: AI workforces, automations, websites, videos and social media with AI.">
+<meta property="og:image" content="https://aiskillph.online/media/poster.jpg">
+<meta property="og:url" content="https://aiskillph.online/">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="A sales page for 1-on-1 coaching on building AI Workforces, teams of AI employees for businesses, priced at 10,000 pesos. It has a hero video, pictures of a 3D AI office and an automations view, why businesses pay thousands, what the coaching includes, and a checkout with a payment QR code and steps. Black tech look with a bright green accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#06080b;--bg2:#0c1016;--card:#111720;--line:#1f2a36;--ink:#eef3f7;--soft:#9fb0bf;--lime:#3ee07f;--cyan:#4cc9f0;--coral:#ff6f59}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.05;margin:0 0 .45em;font-weight:700}
+h1{font-size:clamp(36px,5.4vw,56px)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+h3{font-size:20px;line-height:1.2;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,84px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--soft);font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:12px;background:var(--lime);color:#03170d;font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:#06080bd9;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px}
+nav b span{color:var(--lime)}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(60% 60% at 80% 30%,#0f3b2633,transparent 70%),
+  linear-gradient(#ffffff08 1px,transparent 1px) 0 0/40px 40px,
+  linear-gradient(90deg,#ffffff08 1px,transparent 1px) 0 0/40px 40px,var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:var(--lime);border:1px solid #3ee07f55;border-radius:99px;padding:6px 12px;margin-bottom:18px}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 14px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--soft);font-size:15px}
+.facts span::before{content:"✓ ";color:var(--lime)}
+.phone{justify-self:center;width:min(100%,340px);border-radius:28px;padding:10px;background:#0d131a;border:1px solid var(--line);box-shadow:0 0 0 1px #3ee07f22,0 30px 80px #3ee07f1f}
+.phone video{width:100%;aspect-ratio:9/16;border-radius:20px;background:#000;object-fit:cover}
+.phone p{text-align:center;font-size:14px;color:var(--soft);margin:10px 0 2px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* inside */
+.dark2{background:var(--bg2);border-block:1px solid var(--line)}
+.shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px;margin-top:26px}
+@media(max-width:860px){.shots{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/11}
+figcaption{padding:12px 16px;font-size:15px;color:var(--soft)}
+figcaption b{color:var(--ink)}
+
+/* why */
+.cmp{display:grid;gap:14px;margin:26px 0 8px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:16px;align-items:center}
+.months{display:flex;gap:4px}
+.months span{flex:1;height:46px;border-radius:6px;background:#ff6f5926;border:1px solid #ff6f5966;display:grid;place-items:center;font-size:13px;font-weight:600;color:#ffb3a6}
+.once{height:46px;border-radius:8px;display:flex;align-items:center;padding:0 14px;font-weight:600;font-size:15px;background:#3ee07f1f;border:1px solid var(--lime);color:var(--lime)}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr);gap:6px}.months span:nth-child(n+7){display:none}}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:30px}
+.points div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.points p{color:var(--soft);font-size:16px;margin:0}
+
+/* roles */
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:24px}
+.role{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.role ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:16px}
+.role.any{border-color:var(--lime);background:#3ee07f12}
+.role.any p{color:var(--soft);margin:0}
+
+/* offer */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.offer{display:grid;gap:12px;margin-top:8px}
+.item{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.item .n{height:56px;border-radius:12px;background:#3ee07f1a;color:var(--lime);display:grid;place-items:center;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:18px;text-align:center;line-height:1}
+.item .n small{display:block;font-size:11px;font-weight:600}
+.item b{display:block}
+.item p{margin:2px 0 0;color:var(--soft);font-size:16px}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px}
+.steps span{width:40px;height:40px;border-radius:50%;border:1px solid var(--lime);color:var(--lime);display:grid;place-items:center;font-weight:700}
+.steps p{margin:0;color:var(--soft);font-size:16px}
+.steps b{display:block;color:var(--ink)}
+
+/* checkout */
+.checkout{background:radial-gradient(50% 60% at 20% 0%,#0f3b2655,transparent 70%),var(--bg2);border-top:1px solid var(--line)}
+.box{background:var(--card);border:1px solid #3ee07f66;border-radius:20px;padding:clamp(20px,3vw,32px);box-shadow:0 0 60px #3ee07f14}
+.amount{font-family:"Space Grotesk",sans-serif;font-size:clamp(44px,6vw,64px);font-weight:700;color:var(--lime);line-height:1;margin:6px 0 4px}
+.box .sub{color:var(--soft);font-size:15px;margin-bottom:18px}
+.incl{list-style:none;padding:0;margin:0 0 4px;display:grid;gap:10px}
+.incl li{padding-left:30px;position:relative}
+.incl li small{display:block;color:var(--soft);font-size:15px}
+.incl li::before{content:"";position:absolute;left:2px;top:6px;width:15px;height:9px;border-left:3px solid var(--lime);border-bottom:3px solid var(--lime);transform:rotate(-45deg)}
+.pay{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:560px){.pay{grid-template-columns:minmax(0,1fr)}}
+.qr{background:#fff;border-radius:14px;padding:8px;max-width:240px}
+.qr img{border-radius:8px}
+.paysteps{margin:0;padding-left:20px;display:grid;gap:10px;color:var(--soft);font-size:16px}
+.paysteps b{color:var(--ink)}
+.box .btn{width:100%;margin-top:18px}
+.small{font-size:14px;color:var(--soft);margin:12px 0 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:600;min-height:28px}
+.faq p{color:var(--soft);margin:10px 0 0;font-size:16px}
+
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-top:22px}
+.pains div{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--coral);border-radius:12px;padding:16px 18px;font-size:17px}
+.punch{font-family:"Space Grotesk",sans-serif;font-size:clamp(22px,3vw,30px);font-weight:600;line-height:1.25;margin:34px 0 0;max-width:30ch}
+.punch span{color:var(--lime)}
+.story{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.story .me img{aspect-ratio:9/16;object-fit:cover;object-position:center 40%}
+.story b.hi{color:var(--lime)}
+.sig{font-family:"Space Grotesk",sans-serif;font-size:22px;color:var(--lime);margin:0}
+@media(max-width:760px){.story{grid-template-columns:minmax(0,1fr)}.story .me{max-width:260px}}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:24px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.skill s{color:var(--soft);font-size:15px;text-decoration-color:var(--coral);text-decoration-thickness:2px}
+.skill h3{margin:6px 0 4px;color:var(--lime)}
+.skill p{margin:0;color:var(--soft);font-size:16px}
+.for{background:var(--card);border:1px solid var(--lime);border-radius:16px;padding:22px}
+.for.no{border-color:var(--line)}
+.for ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.for li{padding-left:28px;position:relative}
+.for li::before{content:"✓";position:absolute;left:0;color:var(--lime);font-weight:700}
+.for.no li::before{content:"✕";color:var(--coral)}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.form{display:grid;gap:12px;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.form h3{margin:0}
+.form label{display:grid;gap:6px;font-size:15px;font-weight:600}
+.form input[type=text],.form input[type=email],.form input[type=tel]{min-height:48px;border-radius:10px;border:1px solid var(--line);background:#0a0f15;color:var(--ink);padding:0 14px;font:16px Inter,system-ui,sans-serif}
+.form input:focus-visible{outline:3px solid var(--cyan);outline-offset:1px}
+.form input[type=file]{font-size:15px;color:var(--soft)}
+.form .check{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-weight:400;color:var(--soft);font-size:14px;align-items:start}
+.form .check input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--lime)}
+.form .hp{position:absolute;left:-9999px}
+.form .btn:disabled{opacity:.6;cursor:wait}
+.err{color:#ffb3a6;font-size:15px;margin:0;min-height:1em}
+.done{display:none;margin-top:20px;padding:20px;border-radius:14px;background:#3ee07f14;border:1px solid var(--lime)}
+.done h3{color:var(--lime)}
+.done p{color:var(--soft);font-size:16px}
+</style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','940309375651227');
+fbq('track','PageView');
+</script>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=940309375651227&ev=PageView&noscript=1"></noscript>
+
+<nav><div class="wrap"><b>Grow with <span>Glenn</span></b><a class="btn enroll" href="#checkout">Secure Your Coaching Spot</a></div></nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <div class="tag">1-on-1 coaching for VAs and freelancers</div>
+      <h1>What if you could build AI systems that businesses would pay <span style="color:var(--lime)">$4,000+ (₱250K+)</span> to implement?</h1>
+      <p class="lead">You don't need to master 5 different skills or spend years learning to code. I'll show you how to build AI workforces and automation systems, solve real business problems, and turn those skills into high-ticket services for international clients.</p>
+      <div class="cta">
+        <a class="btn enroll" href="#checkout">Secure Your Coaching Spot</a>
+        <a class="btn ghost" href="#pain">Is this for me?</a>
+      </div>
+      <div class="facts"><span>2-hour live session</span><span>+1 free follow-up hour</span><span>45 days chat support</span><span>No coding</span></div>
+    </div>
+    <div class="phone">
+      <video src="media/how-i-charge-4k.mp4" poster="media/poster.jpg" controls playsinline preload="metadata"></video>
+      <p>Watch: how I charge $4k for an AI Workforce</p>
+    </div>
+  </div>
+</header>
+
+<section class="band dark2" id="pain">
+  <div class="wrap">
+    <h2>Sound familiar?</h2>
+    <div class="pains" id="pains"></div>
+    <p class="punch">Hindi ka tamad. Mali lang ang binebenta mo: <span>ang oras mo.</span></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap story">
+    <figure class="me"><img src="media/glenn.jpg" alt="Glenn" loading="lazy"></figure>
+    <div>
+      <h2>Ganyan din ako dati</h2>
+      <p class="lead">5 years akong freelancer. Palipat-lipat ng client, sabay-sabay ang trabaho para lang umabot ang kita. May client pa nga ako na <b>$100 a month</b> lang ang bayad.</p>
+      <p class="lead">Akala ko ganun talaga: kailangan mo lang dagdagan ang oras mo.</p>
+      <p class="lead">Hanggang natutunan kong mag-build ng AI Workforce para sa mga business. Ngayon, <b class="hi">$4,000</b> na ang singil ko sa isang client, para sa isang project lang.</p>
+      <p class="lead">Hindi dahil mas mahaba na ang oras ko. Iba na kasi ang binebenta ko. At ito mismo ang ituturo ko sa'yo.</p>
+      <p class="sig">Glenn</p>
+    </div>
+  </div>
+</section>
+
+<section class="band dark2" id="inside">
+  <div class="wrap">
+    <h2>This is what you'll learn to build</h2>
+    <p class="lead">My own AI office runs my content and leads every day. You'll build one like it, then build them for clients.</p>
+    <div class="shots">
+      <figure><img src="media/office-night.jpg" alt="3D view of the AI office with departments and AI employees at work" loading="lazy"><figcaption><b>The AI office.</b> Every AI employee has a desk, a department and one job.</figcaption></figure>
+      <figure><img src="media/automations.jpg" alt="Automations view: AI employee cards connected by glowing lines ending at Your yes" loading="lazy"><figcaption><b>The Automations view.</b> Work passes from one employee to the next, then waits for the owner's yes.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+
+<section class="band dark2" id="skills">
+  <div class="wrap">
+    <h2>Hindi mo na kailangang aralin isa-isa ang bawat skill</h2>
+    <p class="lead">Dati, para kumita ka ng mas malaki, kailangan mong mag-aral ng isang specific skill for months. Ngayon, kaya na ng AI gawin ang mga ito. Ituturo ko sa'yo kung paano.</p>
+    <div class="skills" id="skillgrid"></div>
+    <p class="punch">Hindi kita tinuturuang maging tamad. Tinuturuan kitang <span>gamitin ang AI</span> para magawa mo ang trabaho ng isang buong team.</p>
+  </div>
+</section>
+
+<section class="band" id="why">
+  <div class="wrap">
+    <h2>Why businesses pay thousands for this</h2>
+    <p class="lead">Every business owner knows they should post every day and answer every lead fast. Most don't have the time. Their other option is hiring people, and that bill comes every month.</p>
+    <div class="cmp">
+      <div class="row"><b>Staff or an agency</b><div class="months" id="months"></div></div>
+      <div class="row"><b>AI Workforce</b><div class="once">One setup, then a small monthly AI subscription</div></div>
+    </div>
+    <div class="points" id="points"></div>
+  </div>
+</section>
+
+<section class="band dark2">
+  <div class="wrap">
+    <h2>It's not just a few tasks</h2>
+    <p class="lead">Once you know how to build one AI employee, you can build any role a business needs.</p>
+    <div class="roles" id="roles"></div>
+  </div>
+</section>
+
+
+<section class="band dark2" id="who">
+  <div class="wrap">
+    <h2>Para kanino ito?</h2>
+    <div class="two">
+      <div class="for"><h3>Para sa'yo ito kung...</h3><ul id="forlist"></ul></div>
+      <div class="for no"><h3>Hindi ito para sa'yo kung...</h3><ul id="notlist"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="offer-sec">
+  <div class="wrap two">
+    <div>
+      <h2>Everything you get</h2>
+      <p class="lead">Not a course you watch alone. We build it together, live, on your own computer, and I stay with you after.</p>
+      <div class="offer" id="offer"></div>
+    </div>
+    <div>
+      <h2>How the session goes</h2>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="band checkout" id="checkout">
+  <div class="wrap two">
+    <div class="box">
+      <h2>1-on-1 AI Workforce coaching</h2>
+      <div class="amount">₱10,000</div>
+      <div class="sub">One-time payment. Everything below is included.</div>
+      <ul class="incl" id="incl"></ul>
+    </div>
+    <div class="box">
+      <h2>How to pay</h2>
+      <div class="pay">
+        <div class="qr"><img src="media/maribank-qr.jpg" alt="MariBank InstaPay QR code for PHP 10,000, 1-on-1 Coaching"></div>
+        <ol class="paysteps">
+          <li><b>Scan the QR</b> with GCash, Maya or any bank app that supports InstaPay.</li>
+          <li><b>Pay ₱10,000.</b> The amount is already set in the QR.</li>
+          <li><b>Screenshot your receipt.</b></li>
+          <li><b>Upload it below</b> with your name and email.</li>
+          <li><b>Check your email,</b> then message me on Messenger so we can book your 2-hour session.</li>
+        </ol>
+      </div>
+      <form class="form" id="payform" novalidate>
+        <h3>Upload your payment screenshot</h3>
+        <label>Full name<input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+        <label>Mobile number or Messenger name<input type="tel" name="phone" autocomplete="tel" maxlength="80"></label>
+        <label>InstaPay reference number<input type="text" name="ref" required maxlength="80"></label>
+        <label>Payment screenshot<input type="file" name="file" accept="image/*" required></label>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="check"><input type="checkbox" name="ok" required><span>I agree that Glenn may use these details to confirm my payment and book my coaching session.</span></label>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn" type="submit" id="send">Secure My Coaching Spot</button>
+      </form>
+      <div class="done" id="done" tabindex="-1">
+        <h3>You're in! 🎉</h3>
+        <p>I received your payment details. A confirmation is on its way to your email.</p>
+        <p><b style="color:var(--ink)">Next step:</b> message me on Messenger and send the same screenshot. That's where we'll confirm your payment and schedule your session. I'll get back to you within 24 hours.</p>
+        <a class="btn" href="https://m.me/Growwithglenn" target="_blank" rel="noopener">Message me on Messenger</a>
+      </div>
+      <p class="small">Paying from outside the Philippines? <a href="https://m.me/Growwithglenn" target="_blank" rel="noopener">Message me</a> and I'll send another way to pay.</p>
+    </div>
+  </div>
+  <div class="wrap faq" style="margin-top:clamp(32px,5vw,56px)">
+    <h2>Questions</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <span>Grow with Glenn · AI Workforce coaching</span>
+    <span>$4,000 is what this kind of setup can be priced at, not a promise of income.</span>
+  </div>
+</footer>
+
+<script>
+{
+
+  const pains = [
+    "Gising ka ng 2 AM para sa client sa ibang timezone, tapos $3 an hour lang ang bayad sa'yo.",
+    "Ilang taon ka nang nagtatrabaho, pero pareho pa rin ang rate mo. Tumataas ang bilihin, hindi ang sahod mo.",
+    "Isang message lang ng client na \"We're letting you go,\" wala ka nang income bukas.",
+    "Hindi ka makapag-leave. Kapag nagkasakit ka, walang bayad.",
+    "Daan-daang job posts na ang inaplayan mo, kasabay ng libu-libong VA, pero \"seen\" lang.",
+    "Nakikita mong kaya na ng AI ang mga dati mong tasks, at kinakabahan ka kung may trabaho ka pa next year.",
+    "Nasa bahay ka nga, pero hindi mo kasama ang pamilya mo, kasi buong araw kang nakatutok sa laptop.",
+    "Pagod ka na sa 9-5 at sa traffic. Gusto mong mag-freelance, pero takot ka na baka hindi sapat ang kikitain."
+  ];
+  document.getElementById("pains").innerHTML = pains.map(p=>`<div>${p}</div>`).join("");
+
+  const skills = [
+    ["website designer","Websites with AI","Gumawa ng website para sa client nang hindi nag-aaral ng web design for months."],
+    ["video editor","Video editing with AI","Raw clip in, finished reel out, with captions and cover."],
+    ["social media manager","Social media with AI","Captions, hashtags, covers and a posting schedule, every day."],
+    ["GHL automation expert","Automations with AI","Lead follow-ups, reminders and lead sheets, without a complicated builder."]
+  ];
+  document.getElementById("skillgrid").innerHTML = skills.map(([a,b,c])=>
+    `<div class="skill"><s>Aralin maging ${a}</s><h3>${b}</h3><p>${c}</p></div>`).join("");
+
+  const forlist = [
+    "VA o freelancer ka na pagod nang mababa ang bayad per hour",
+    "Gusto mong umalis sa 9-5 pero hindi mo alam kung saan magsisimula",
+    "Aspiring freelancer ka at gusto mo ng skill na in demand ngayon",
+    "Gusto mong magbenta ng project, hindi oras",
+    "Handa kang mag-practice at mag-build habang natututo"
+  ];
+  const notlist = [
+    "Naghahanap ka ng get-rich-quick o pera nang walang trabaho",
+    "Ayaw mong mag-practice pagkatapos ng session",
+    "Ayaw mong humarap o mag-pitch sa business owners"
+  ];
+  document.getElementById("forlist").innerHTML = forlist.map(x=>`<li>${x}</li>`).join("");
+  document.getElementById("notlist").innerHTML = notlist.map(x=>`<li>${x}</li>`).join("");
+
+  document.getElementById("months").innerHTML =
+    ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"].map(m=>`<span>${m}</span>`).join("");
+
+  const points = [
+    ["No salary","No benefits, no overtime, no sick days, and it never quits."],
+    ["Works every day","Content goes out and leads get answers, even when the owner is busy."],
+    ["The owner just approves","Nothing goes out without their yes, so they stay in control."],
+    ["One payment, not payroll","One setup instead of a payroll bill every single month."]
+  ];
+  document.getElementById("points").innerHTML = points.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("");
+
+  const roles = [
+    ["Marketing",["Video editor","Caption writer","Thumbnail maker","Content scheduler","Ads manager"]],
+    ["Sales",["Lead researcher","Lead follow-up","Appointment reminders"]],
+    ["Operations",["Reports","Research","Client onboarding","Email drafts"]],
+    ["Admin and finance",["Bookkeeping help","Invoices","Data entry"]]
+  ];
+  document.getElementById("roles").innerHTML = roles.map(([h,l])=>
+    `<div class="role"><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("") +
+    `<div class="role any"><h3>Anything they repeat</h3><p>Any task a business does every week can become an AI employee's job.</p></div>`;
+
+  const offer = [
+    ["2<small>HOURS</small>","2-hour 1-on-1 live session","We build your AI office together, on your own computer."],
+    ["+1<small>HOUR</small>","Free 1-hour follow-up session","After you've tried it on your own, we fix what's stuck and go further."],
+    ["45<small>DAYS</small>","45 days of chat support","Message me when you get stuck building for yourself or a client."],
+    ["$","How to sell it to clients","How to price it, what to say to a business owner, and how to charge per project."],
+    ["✓","Your own working AI office","Something real you can demo to clients from day one."],
+    ["AI","Web design, video editing and social media with AI","How to do each of these with AI, so you can offer them to clients without learning each skill from scratch."],
+    ["AI","Automations with AI","Lead follow-ups, reminders and lead sheets, the kind of work people learn GHL for."]
+  ];
+  document.getElementById("offer").innerHTML = offer.map(([n,b,p])=>
+    `<div class="item"><div class="n">${n}</div><div><b>${b}</b><p>${p}</p></div></div>`).join("");
+
+  const steps = [
+    ["Set up your tools","We install everything together on your computer."],
+    ["Build your first AI employees","Each one gets one job, its own rules and the business's voice."],
+    ["Connect them into a team","Work passes from one employee to the next, and the owner approves."],
+    ["Add any role a client needs","Marketing, sales, operations, admin: the same method every time."],
+    ["Price it and pitch it","How to explain the value to a business owner and charge per project."]
+  ];
+  document.getElementById("steps").innerHTML = steps.map(([b,p],i)=>
+    `<li><span>${i+1}</span><p><b>${b}</b>${p}</p></li>`).join("");
+
+  const incl = [
+    ["2-hour 1-on-1 live coaching session","On your own computer, step by step"],
+    ["Free 1-hour follow-up session","Booked after your first session"],
+    ["45 days of chat support","Starting from your first session"],
+    ["How to sell it to clients","Pricing, pitch and what to say"],
+    ["Your own working AI office","To demo to clients"],
+    ["Web design, video editing and social media with AI","Offer them without learning each skill for months"],
+    ["Automations with AI","Follow-ups, reminders, lead sheets"],
+    ["No coding needed","Beginner friendly"]
+  ];
+  document.getElementById("incl").innerHTML = incl.map(([a,b])=>`<li>${a}<small>${b}</small></li>`).join("");
+
+  const faq = [
+    ["Do I need to know how to code?","No. Everything is set up with plain-language tools, and I walk you through each step."],
+    ["What do I need?","A laptop or desktop and a stable internet connection. The AI tools have a small monthly subscription, separate from the coaching fee."],
+    ["How do I book after paying?","Upload your screenshot in the form above. You'll get a confirmation email, then message me on Messenger with the same screenshot. I'll confirm your payment within 24 hours and we pick a time for your 2-hour session."],
+    ["Will I earn $4,000 per client?","Not guaranteed. $4,000 is what this kind of setup can be priced at. Your results depend on your clients and your work."],
+    ["Is it for beginners?","Yes. If you've used ChatGPT or Claude before, you're ready. If not, we start from zero."]
+  ];
+  document.getElementById("faq").innerHTML = faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+}
+{
+  const ENDPOINT = "APPS_SCRIPT_URL";
+  const track = (ev, data) => { try { window.fbq && fbq("track", ev, data); } catch (e) {} };
+  let started = false;
+  document.querySelectorAll("a.enroll").forEach(a => a.addEventListener("click", () => {
+    if (!started) { started = true; track("InitiateCheckout", {value: 10000, currency: "PHP"}); }
+  }));
+
+  function shrink(file) {
+    return new Promise((ok, no) => {
+      const img = new Image(), url = URL.createObjectURL(file);
+      img.onload = () => {
+        const max = 1600, k = Math.min(1, max / Math.max(img.width, img.height));
+        const c = document.createElement("canvas");
+        c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        ok(c.toDataURL("image/jpeg", 0.85).split(",")[1]);
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); no(new Error("img")); };
+      img.src = url;
+    });
+  }
+
+  const form = document.getElementById("payform"), err = document.getElementById("err"), btn = document.getElementById("send");
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    err.textContent = "";
+    const f = form.elements;
+    const email = f.email.value.trim();
+    if (!f.name.value.trim()) return err.textContent = "Please enter your full name.";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return err.textContent = "Please enter a valid email.";
+    if (!f.ref.value.trim()) return err.textContent = "Please enter the InstaPay reference number from your receipt.";
+    const file = f.file.files[0];
+    if (!file || !file.type.startsWith("image/")) return err.textContent = "Please choose your payment screenshot (an image).";
+    if (!f.ok.checked) return err.textContent = "Please tick the box to agree.";
+    btn.disabled = true; btn.textContent = "Uploading…";
+    try {
+      const data = await shrink(file);
+      const res = await fetch(ENDPOINT, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: JSON.stringify({
+        name: f.name.value, email, phone: f.phone.value, ref: f.ref.value, website: f.website.value, mime: "image/jpeg", file: data
+      })});
+      const out = await res.json();
+      if (!out.ok) throw new Error(out.error || "fail");
+      track("Purchase", {value: 10000, currency: "PHP", content_name: "1-on-1 AI Workforce coaching"});
+      form.style.display = "none";
+      const d = document.getElementById("done"); d.style.display = "block"; d.focus();
+    } catch (x) {
+      err.innerHTML = 'Upload didn\'t go through. Please try again, or send your screenshot on <a href="https://m.me/Growwithglenn" target="_blank" rel="noopener">Messenger</a>.';
+      btn.disabled = false; btn.textContent = "Secure My Coaching Spot";
+    }
+  });
+}
+</script>
+</body>
+</html>
